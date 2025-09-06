@@ -11,7 +11,7 @@ AUTH_URL = f"https://dbchangesstudent.edwisely.com/auth/v5/getUserDetails?roll_n
 DATA_URL = f"https://rma2yovfd6.execute-api.ap-south-1.amazonaws.com/prod/getActivityWallDataByType?retrieval_type=-1&view_count=1&activity_type_filter=&search_text="   # 👈 replace with correct one
 
 # Supabase details
-SUPABASE_URL = "https://nzwviqqzfgvpbfntitth.supabase.co/rest/v1/activity_"
+SUPABASE_URL = "https://nzwviqqzfgvpbfntitth.supabase.co/rest/v1/activity"
 SUPABASE_API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im56d3ZpcXF6Zmd2cGJmbnRpdHRoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY2NjI5NDAsImV4cCI6MjA3MjIzODk0MH0.sk9o0co6g-wYpV98Mwz3e1WKyHwn-xRtCzkiMhtA2tk"
 SUPABASE_TABLE = "activity_events"
 
@@ -52,7 +52,7 @@ def fetch_nextgen_data(token):
                 "start_time": item.get("start_time"),
                 "end_time": item.get("end_time"),
                 "status": item.get("activity_status"),
-                "phase": item.get("phase"),
+                "phase": item.get("activity_phase"),
             })
 
         print("📊 Cleaned Data:")
